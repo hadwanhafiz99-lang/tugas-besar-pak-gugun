@@ -1,0 +1,8 @@
+/* Gaya halaman daftar: Bootstrap standar, tabel belang abu-abu */
+body { background-color: #fff; }
+.halaman { padding: 1rem; }
+.halaman h3 { font-weight: 500; }
+.table > thead > tr > th { border-bottom: 2px solid #212529; white-space: nowrap; }
+.table td .btn + .btn { margin-top: .25rem; }
+.dataTables_wrapper .dataTables_length select { display: inline-block; width: auto; }
+.dataTables_wrapper .dataTables_filter input { display: inline-block; width: auto; }
